@@ -9,7 +9,7 @@
         var dropdownMenu = document.querySelector('.menu-filters__menu');
         var dropdownItems = document.querySelectorAll('.menu-filters__item');
         var mainFilterBtns = [];
-        var subcategories = ['pastas', 'aves_res', 'parrillas', 'platos_tradicionales', 'pescados_mariscos', 'pollo_broaster', 'platos_habibi'];
+        var subcategories = ['pastas', 'aves_res', 'parrillas', 'platos_tradicionales', 'pescados_mariscos', 'pollo_broaster', 'platos_habibi', 'menu_kids'];
 
         // Filtrar botones principales (excluir los que están dentro del dropdown y el botón "Ver más")
         for (var i = 0; i < allFilterBtns.length; i++) {

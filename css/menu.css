@@ -396,6 +396,42 @@
     flex-grow: 1;
 }
 
+/* Variante de descripción con opción destacada (ej. Pasticho Grande) */
+.dish__desc-alt {
+    display: block;
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px dashed rgba(212, 175, 55, 0.3);
+    color: var(--text-light);
+    font-size: 0.82rem;
+    line-height: 1.6;
+}
+
+.dish__desc-alt strong {
+    color: var(--gold-bright);
+    font-weight: 600;
+}
+
+/* Precio secundario dentro de la descripción (ej. Pasticho Grande) */
+.dish__price-inline {
+    color: var(--gold-bright);
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.dish__price-inline .dish__price-usd {
+    font-size: inherit;
+    font-weight: inherit;
+    color: inherit;
+}
+
+.dish__price-inline .dish__price-bs {
+    font-size: 0.85em;
+    font-weight: 400;
+    color: var(--text-muted);
+    margin-left: 0.3rem;
+}
+
 /* Extra-style list item (no image) — for sides & acompañamientos */
 .dish--extra {
     background: var(--bg-card);

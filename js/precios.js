@@ -115,6 +115,15 @@
           `<span class="dish__price-bs">${formatBs(bs)}</span>`;
       });
 
+      // Precios secundarios dentro de descripciones (ej. Pasticho Grande)
+      document.querySelectorAll('[data-price-alt]').forEach((el) => {
+        const usd = parseFloat(el.getAttribute('data-price-alt'));
+        if (!usd) return;
+        el.innerHTML =
+          `<span class="dish__price-usd">$${usd.toFixed(2)}</span> ` +
+          `<span class="dish__price-bs">${formatBs(usd * tasa)}</span>`;
+      });
+
       renderDebugWidget({ tasa, source, fallbackJson });
     } catch (err) {
       console.error('[precios.js] No se pudieron cargar los precios:', err);
