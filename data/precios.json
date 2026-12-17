@@ -77,6 +77,21 @@
     { "id": "jugo_mixto", "nombre": "Jugo Mixto", "precio_usd": 4.00, "categoria": "jugos" },
     { "id": "cafe_americano", "nombre": "Café Americano", "precio_usd": 1.50, "categoria": "jugos" },
     { "id": "Mocachino", "nombre": "Mocachino", "precio_usd": 3.00, "categoria": "jugos" },
-    { "id": "Arabe_Mixto_Familiar", "nombre": "Árabe Mixto Familiar", "precio_usd": 20.00, "categoria": "almuerzos" }
+    { "id": "Arabe_Mixto_Familiar", "nombre": "Árabe Mixto Familiar", "precio_usd": 20.00, "categoria": "almuerzos" },
+    { "id": "Combo_1", "nombre": "Combo #1 – Rollos Primavera", "precio_usd": 9.50, "categoria": "comida_china" },
+    { "id": "Combo_2", "nombre": "Combo #2 – Papas Fritas", "precio_usd": 9.50, "categoria": "comida_china" },
+    { "id": "Combo_3", "nombre": "Combo #3 – Pollo Agridulce con Chow Mein", "precio_usd": 11.00, "categoria": "comida_china" },
+    { "id": "Combo_5", "nombre": "Combo #5 – Pollo Agridulce con Rollos Primavera", "precio_usd": 12.50, "categoria": "comida_china" },
+    { "id": "Combo_6", "nombre": "Combo #6 – Pollo Frito con Papas", "precio_usd": 12.50, "categoria": "comida_china" },
+    { "id": "Combo_7", "nombre": "Combo #7 – Pollo Agridulce con Papas", "precio_usd": 12.50, "categoria": "comida_china" },
+    { "id": "Combo_8", "nombre": "Combo #8 – Pollo Frito con Chow Mein", "precio_usd": 11.00, "categoria": "comida_china" },
+    { "id": "Combo_11", "nombre": "Combo #11 – Lomito Salteado con Rollos Primavera", "precio_usd": 14.00, "categoria": "comida_china" },
+    { "id": "Combo_12", "nombre": "Combo #12 – Lomito Salteado con Papas", "precio_usd": 14.00, "categoria": "comida_china" },
+    { "id": "Combo_13", "nombre": "Combo #13 – Lomito Salteado con Chow Mein", "precio_usd": 14.00, "categoria": "comida_china" },
+    { "id": "Combo_14", "nombre": "Combo #14 – Pechuga a la Plancha con Papas", "precio_usd": 15.00, "categoria": "comida_china" },
+    { "id": "Combo_15", "nombre": "Combo #15 – Pechuga a la Plancha con Chow Mein", "precio_usd": 14.50, "categoria": "comida_china" },
+    { "id": "Combo_16", "nombre": "Combo #16 – Pechuga a la Plancha con Rollos Primavera", "precio_usd": 14.00, "categoria": "comida_china" },
+    { "id": "Lomito_Salteado", "nombre": "Lomito Salteado", "precio_usd": 10.00, "categoria": "comida_china" },
+    { "id": "Pollo_Salteado", "nombre": "Pollo Salteado", "precio_usd": 9.00, "categoria": "comida_china" }
   ]
 }
