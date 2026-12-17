@@ -28,6 +28,7 @@
     { "id": "Pollo_Canasta", "nombre": "Pollo Canasta", "precio_usd": 17.00, "categoria": "almuerzos" },
     { "id": "Pasticho", "nombre": "Pasticho Pequeño", "precio_usd": 7.50, "categoria": "almuerzos" },
     { "id": "Pasta_Al_Pesto", "nombre": "Pasta al Pesto", "precio_usd": 7.00, "categoria": "almuerzos" },
+    { "id": "Pasta_3_Salsas", "nombre": "Pasta 3 Salsas", "precio_usd": 10.00, "categoria": "almuerzos" },
     { "id": "Pasta_Carbonara", "nombre": "Pasta Carbonara", "precio_usd": 11.00, "categoria": "almuerzos" },
     { "id": "Pasta_Pollo_Camarones", "nombre": "Pasta con pollo y camarones", "precio_usd": 16.00, "categoria": "almuerzos" },
     { "id": "Bologna_Con_Broaster", "nombre": "Bologna con Broaster", "precio_usd": 9.00, "categoria": "almuerzos" },
